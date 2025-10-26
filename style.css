@@ -1,0 +1,29 @@
+.container{
+    text-align: center;
+    margin-top: 50px;
+}
+#color-box {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    background-color: rgb(252, 247, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #000;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    transition: background-color 0.2s ease;
+}
+#change-color-btn:hover {
+    background-color: #0056b3;
+}
